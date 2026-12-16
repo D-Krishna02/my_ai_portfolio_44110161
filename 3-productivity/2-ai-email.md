@@ -6,7 +6,7 @@
 
 **Subject:** AI-30 MCQ Quiz Generator — Mini-Project & Portfolio Update
 
-Dear [Trainer Name],
+Dear Training Team,
 
 I am writing to share that my **AI-30: MCQ Quiz Generator from Question Bank** mini-project is complete, deployed on Streamlit Community Cloud, and added to my GitHub AI portfolio.
 
@@ -22,7 +22,7 @@ I am writing to share that my **AI-30: MCQ Quiz Generator from Question Bank** m
 Please let me know if you need any additional details for the review.
 
 Best regards,
-Krishna D
+Dhivya Krishna Venkatesan
 B.E-CSE
 
 ---
