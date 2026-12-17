@@ -33,7 +33,8 @@ except ImportError:
 # CONFIGURATION & CONSTANTS
 # ==============================================================================
 GROQ_MODEL = "openai/gpt-oss-20b"
-DEFAULT_DATASET_PATH = os.path.join("data", "topic_facts.csv")
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DEFAULT_DATASET_PATH = os.path.join(BASE_DIR, "data", "topic_facts.csv")
 REQUIRED_COLUMNS = {"fact_id", "subject", "topic", "fact", "difficulty"}
 
 # System prompt (v2 — tightened after prompt improvement for strict uniqueness & grounding)
