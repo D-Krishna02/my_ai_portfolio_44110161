@@ -1,2 +1,1 @@
-https://myaiportfolio44110161-en3tcvvfeomeimrgegtaqk.streamlit.app/
-
+https://myaiportfolio44110161-absst6filuttj8rlga8sc5.streamlit.app/

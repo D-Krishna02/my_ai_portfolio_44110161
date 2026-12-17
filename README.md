@@ -10,7 +10,7 @@
 - **Prompt Engineering:** Iterative prompt refinement (v1 → v2), structured JSON outputs, task decomposition, token calculation, and hallucination logging.
 - **AI-Assisted Coding & Debugging:** Building Python/Streamlit/Pandas apps with Groq LLM APIs, identifying runtime/edge-case bugs, and writing defensive validators.
 - **AI Productivity Workflows:** Generating technical summaries, professional emails, and presentation outlines with manual source verification.
-- **End-to-End AI Mini-Project:** Developing and deploying the **AI-30: MCQ Quiz Generator from Question Bank** ([Live Streamlit App](https://myaiportfolio44110161-en3tcvvfeomeimrgegtaqk.streamlit.app/)).
+- **End-to-End AI Mini-Project:** Developing and deploying the **AI-30: MCQ Quiz Generator from Question Bank** ([Live Streamlit App](https://myaiportfolio44110161-absst6filuttj8rlga8sc5.streamlit.app/)).
 - **Responsible AI & Verification:** Enforcing anti-hallucination `fact_id` checks, detecting short/contradicting facts, and protecting API keys.
 
 ## Portfolio Contents
